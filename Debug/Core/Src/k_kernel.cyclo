@@ -1,0 +1,2 @@
+../Core/Src/k_kernel.c:12:6:osKernelInit	1
+../Core/Src/k_kernel.c:17:5:osKernelStart	1

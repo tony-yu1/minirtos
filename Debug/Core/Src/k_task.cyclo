@@ -1,0 +1,10 @@
+../Core/Src/k_task.c:11:5:osCreateTask	1
+../Core/Src/k_task.c:18:6:osYield	1
+../Core/Src/k_task.c:23:5:osTaskExit	1
+../Core/Src/k_task.c:29:5:osTaskInfo	1
+../Core/Src/k_task.c:37:8:osGetTID	1
+../Core/Src/k_task.c:43:6:osSleep	1
+../Core/Src/k_task.c:49:6:osPeriodYield	1
+../Core/Src/k_task.c:54:5:osSetDeadline	1
+../Core/Src/k_task.c:62:5:osCreateDeadlineTask	1
+../Core/Src/k_task.c:70:6:NULL_TASK	1

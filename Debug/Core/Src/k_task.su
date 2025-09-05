@@ -1,0 +1,10 @@
+../Core/Src/k_task.c:11:5:osCreateTask	32	static,ignoring_inline_asm
+../Core/Src/k_task.c:18:6:osYield	24	static,ignoring_inline_asm
+../Core/Src/k_task.c:23:5:osTaskExit	24	static,ignoring_inline_asm
+../Core/Src/k_task.c:29:5:osTaskInfo	32	static,ignoring_inline_asm
+../Core/Src/k_task.c:37:8:osGetTID	24	static,ignoring_inline_asm
+../Core/Src/k_task.c:43:6:osSleep	32	static,ignoring_inline_asm
+../Core/Src/k_task.c:49:6:osPeriodYield	24	static,ignoring_inline_asm
+../Core/Src/k_task.c:54:5:osSetDeadline	32	static,ignoring_inline_asm
+../Core/Src/k_task.c:62:5:osCreateDeadlineTask	32	static,ignoring_inline_asm
+../Core/Src/k_task.c:70:6:NULL_TASK	16	static

@@ -1,0 +1,4 @@
+../Core/Src/k_mem.c:16:5:k_mem_init	1
+../Core/Src/k_mem.c:23:7:k_mem_alloc	1
+../Core/Src/k_mem.c:31:5:k_mem_dealloc	1
+../Core/Src/k_mem.c:39:5:k_mem_count_extfrag	1
